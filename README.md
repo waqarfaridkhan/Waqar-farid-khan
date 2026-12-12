@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Waqar Farid - AI-Powered Developer and Entrepreneur" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/banner.svg" alt="Waqar Farid - AI-Powered Developer and Entrepreneur" width="100%">
 
 *4+ years of professional experience across business development, marketing and team management, now building AI-powered web projects as a BS IT student and developer.*
 
@@ -9,13 +9,13 @@
 
 <br>
 
-<img src="assets/highlights.svg" alt="Highlights: 4+ years experience, 4 organizations, 4 languages, BS IT 7th semester" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/highlights.svg" alt="Highlights: 4+ years experience, 4 organizations, 4 languages, BS IT 7th semester" width="100%">
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/divider.svg" alt="" width="100%">
 
-<img src="assets/section-about.svg" alt="About Me" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/section-about.svg" alt="About Me" width="100%">
 
 - 🔭 **AI-Powered Developer, Developer & Entrepreneur** based in **Sahiwal, Pakistan**.
 - 🎓 Currently in the **7th semester of BS Information Technology** at the **Virtual University of Pakistan**.
@@ -26,9 +26,9 @@
 - 🗣️ I speak **English, Urdu, Punjabi and Korean**.
 - ⚡ Fun fact: I enjoy **traveling, reading books, gaming and creative designing**.
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/divider.svg" alt="" width="100%">
 
-<img src="assets/section-experience.svg" alt="Experience" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/section-experience.svg" alt="Experience" width="100%">
 
 | Period | Role | Company | Focus |
 |:--|:--|:--|:--|
@@ -37,11 +37,11 @@
 | **Oct 2023 – Mar 2024** | Marketing Associate | **MZK Chicken Limited**, UK | Marketing and brand promotion |
 | **Jul 2022 – Oct 2022** | Call Centre Agent | **Infinite Solutions** | Customer communication and support |
 
-<img src="assets/timeline.svg" alt="Career timeline 2022 to 2026" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/timeline.svg" alt="Career timeline 2022 to 2026" width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/divider.svg" alt="" width="100%">
 
-<img src="assets/section-work.svg" alt="What I've Worked On" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/section-work.svg" alt="What I've Worked On" width="100%">
 
 - 🛒 **Sahiwal Mart** *(in development)*: a web project built for the local Sahiwal market.
 - 🌐 **Personal Portfolio** *(in development)*: my single-page developer portfolio website.
@@ -50,9 +50,9 @@
 - 🐍 **Python Projects**: Scholarship Evaluator, Pharmacy Manager and the Smart Life Planner assignment (trip planner and budget manager).
 - 🎨 **Creative Design**: graphic design and UI work for websites and projects.
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/divider.svg" alt="" width="100%">
 
-<img src="assets/section-stack.svg" alt="Tech Stack" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/section-stack.svg" alt="Tech Stack" width="100%">
 
 ### Backend
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
@@ -113,9 +113,9 @@
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/divider.svg" alt="" width="100%">
 
-<img src="assets/section-competencies.svg" alt="Core Competencies" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/section-competencies.svg" alt="Core Competencies" width="100%">
 
 | Area | Details |
 |:--|:--|
@@ -126,16 +126,16 @@
 | 🎨 **Design** | Graphic design, creative designing, UI ideas |
 | 🗣️ **Languages** | English, Urdu, Punjabi, Korean |
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/divider.svg" alt="" width="100%">
 
-<img src="assets/section-education.svg" alt="Education" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/section-education.svg" alt="Education" width="100%">
 
 - 🎓 **BS Information Technology**, Virtual University of Pakistan (currently in 7th semester)
 - 💼 **Professional experience** across business development, marketing and administration in Pakistan, the UK and the USA
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/divider.svg" alt="" width="100%">
 
-<img src="assets/section-stats.svg" alt="GitHub Stats" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/section-stats.svg" alt="GitHub Stats" width="100%">
 
 <div align="center">
 
@@ -146,9 +146,9 @@
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/divider.svg" alt="" width="100%">
 
-<img src="assets/section-contact.svg" alt="Let's Connect" width="100%">
+<img src="https://raw.githubusercontent.com/waqarfaridkhan/Waqar-farid-khan01/main/section-contact.svg" alt="Let's Connect" width="100%">
 
 <div align="center">
 
