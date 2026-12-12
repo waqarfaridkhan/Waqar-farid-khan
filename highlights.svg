@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Highlights: 4+ years experience, 4 organizations, 4 languages, BS IT 7th semester"><defs><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset=".55" stop-color="#bc8cff"/><stop offset="1" stop-color="#3fb9a8"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#16213e"/><stop offset="1" stop-color="#1c1b3d"/></linearGradient></defs><style>
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.u{opacity:0;animation:up .8s ease forwards}
+.f{opacity:0;animation:fade .9s ease forwards}
+</style><g class="u" style="animation-delay:0.0s"><rect x="0" y="0" width="270" height="150" rx="18" fill="url(#bg)" stroke="#30363d"/>
+<text x="135" y="75" text-anchor="middle" font-size="54" font-weight="800" fill="url(#acc)" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">4+</text>
+<text x="135" y="105" text-anchor="middle" font-size="17" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Years Experience</text>
+<text x="135" y="128" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Business · Marketing · Tech</text></g><g class="u" style="animation-delay:0.15s"><rect x="310" y="0" width="270" height="150" rx="18" fill="url(#bg)" stroke="#30363d"/>
+<text x="445" y="75" text-anchor="middle" font-size="54" font-weight="800" fill="url(#acc)" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">4</text>
+<text x="445" y="105" text-anchor="middle" font-size="17" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Organizations</text>
+<text x="445" y="128" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Pakistan · UK · USA</text></g><g class="u" style="animation-delay:0.3s"><rect x="620" y="0" width="270" height="150" rx="18" fill="url(#bg)" stroke="#30363d"/>
+<text x="755" y="75" text-anchor="middle" font-size="54" font-weight="800" fill="url(#acc)" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">4</text>
+<text x="755" y="105" text-anchor="middle" font-size="17" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Languages</text>
+<text x="755" y="128" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">English · Urdu · Punjabi · Korean</text></g><g class="u" style="animation-delay:0.44999999999999996s"><rect x="930" y="0" width="270" height="150" rx="18" fill="url(#bg)" stroke="#30363d"/>
+<text x="1065" y="75" text-anchor="middle" font-size="42" font-weight="800" fill="url(#acc)" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">BSIT</text>
+<text x="1065" y="105" text-anchor="middle" font-size="17" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Virtual University</text>
+<text x="1065" y="128" text-anchor="middle" font-size="13" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">7th Semester · 2026</text></g></svg>

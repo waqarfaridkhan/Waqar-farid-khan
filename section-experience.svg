@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Experience">
+<defs><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset=".55" stop-color="#bc8cff"/><stop offset="1" stop-color="#3fb9a8"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#16213e"/><stop offset="1" stop-color="#1c1b3d"/></linearGradient></defs><style>
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.u{opacity:0;animation:up .8s ease forwards}
+.f{opacity:0;animation:fade .9s ease forwards}
+</style>
+<rect x="1" y="1" width="1198" height="62" rx="14" fill="url(#bg)" stroke="#30363d"/>
+<rect x="1" y="1" width="9" height="62" rx="4" fill="url(#acc)"/>
+<text class="f" x="38" y="40" font-size="26" font-weight="700" fill="#f0f6fc" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Experience</text>
+<rect x="38" y="49" width="0" height="3" rx="1.5" fill="url(#acc)"><animate attributeName="width" from="0" to="150" dur="1s" begin="0.2s" fill="freeze"/></rect>
+<text class="f" x="1166" y="38" text-anchor="end" font-size="15" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" style="animation-delay:.3s">Where I've worked</text>
+</svg>
